@@ -1,6 +1,6 @@
 # Simulateur de pompier
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 (ancien nom : Pompiers 18)
 
@@ -90,10 +90,10 @@ Menu (Échap) → onglet **Graphismes** :
 Les modules ES exigent un serveur HTTP. Depuis `public/web/` :
 
 ```bash
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
-puis http://localhost:5180/loisirs/simulateur-pompier/
+puis http://localhost:8000/loisirs/simulateur-pompier/
 
 Après une mise à jour du jeu, faire **Ctrl + Maj + R** une fois. Sinon, le navigateur peut garder d'anciens modules en cache, et le jeu reste bloqué sur l'écran de chargement sans erreur visible.
 
